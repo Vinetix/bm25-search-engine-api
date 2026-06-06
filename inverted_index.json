@@ -1,0 +1,159 @@
+{
+    "quick": [
+        1001
+    ],
+    "brown": [
+        1001
+    ],
+    "fox": [
+        1001
+    ],
+    "jumps": [
+        1001
+    ],
+    "over": [
+        1001
+    ],
+    "lazy": [
+        1001
+    ],
+    "dog": [
+        1001
+    ],
+    "python": [
+        1002,
+        1004
+    ],
+    "highlevel": [
+        1002
+    ],
+    "generalpurpose": [
+        1002
+    ],
+    "programming": [
+        1002
+    ],
+    "language": [
+        1002
+    ],
+    "information": [
+        1003
+    ],
+    "retrieval": [
+        1003
+    ],
+    "ir": [
+        1003
+    ],
+    "really": [
+        1003
+    ],
+    "that": [
+        1003
+    ],
+    "hard": [
+        1003
+    ],
+    "no": [
+        1003
+    ],
+    "just": [
+        1003
+    ],
+    "math": [
+        1003
+    ],
+    "pandas": [
+        1004
+    ],
+    "makes": [
+        1004
+    ],
+    "data": [
+        1004
+    ],
+    "manipulation": [
+        1004
+    ],
+    "incredibly": [
+        1004
+    ],
+    "easy": [
+        1004
+    ],
+    "efficient": [
+        1004
+    ],
+    "apple": [
+        1005
+    ],
+    "should": [
+        1005
+    ],
+    "all": [
+        1005
+    ],
+    "treated": [
+        1005
+    ],
+    "exact": [
+        1005
+    ],
+    "same": [
+        1005
+    ],
+    "word": [
+        1005
+    ],
+    "core": [
+        1006
+    ],
+    "search": [
+        1006
+    ],
+    "engine": [
+        1006
+    ],
+    "inverted": [
+        1006
+    ],
+    "index": [
+        1006
+    ],
+    "tokens": [
+        1007
+    ],
+    "stems": [
+        1007
+    ],
+    "stopwords": [
+        1007
+    ],
+    "vocabulary": [
+        1007
+    ],
+    "parser": [
+        1007
+    ],
+    "12345": [
+        1008
+    ],
+    "numbers": [
+        1008
+    ],
+    "shouldnt": [
+        1008
+    ],
+    "break": [
+        1008
+    ],
+    "custom": [
+        1008
+    ],
+    "tokenizer": [
+        1008
+    ],
+    "hopefully": [
+        1008
+    ]
+}

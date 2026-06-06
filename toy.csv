@@ -1,0 +1,8 @@
+1001,The quick brown fox jumps over the lazy dog!,"['quick', 'brown', 'fox', 'jumps', 'over', 'lazy', 'dog']"
+1002,"Python is a high-level, general-purpose programming language.","['python', 'highlevel', 'generalpurpose', 'programming', 'language']"
+1003,"Is Information Retrieval (IR) really that hard? No, it's just math.","['information', 'retrieval', 'ir', 'really', 'that', 'hard', 'no', 'just', 'math']"
+1004,Pandas makes data manipulation in Python incredibly easy and efficient!!!,"['pandas', 'makes', 'data', 'manipulation', 'python', 'incredibly', 'easy', 'efficient']"
+1005,"APPLE, Apple, and apple should all be treated as the exact same word.","['apple', 'apple', 'apple', 'should', 'all', 'treated', 'exact', 'same', 'word']"
+1006,The core of a search engine is the inverted index.,"['core', 'search', 'engine', 'inverted', 'index']"
+1007,"Tokens, stems, and stop-words: the vocabulary of a parser.","['tokens', 'stems', 'stopwords', 'vocabulary', 'parser']"
+1008,"12345 numbers shouldn't break our custom tokenizer, hopefully....","['12345', 'numbers', 'shouldnt', 'break', 'custom', 'tokenizer', 'hopefully']"
